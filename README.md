@@ -5,6 +5,7 @@
 - [Choose a disease on the site](https://newscience.ac/drugs-in-development), with a free file for each
 - By program: `https://newscience.ac/api/v1/drugs-in-development?disease=iga-nephropathy` (JSON, or CSV with `&format=csv`), free, no key
 - In Claude or ChatGPT: the tool `get_drugs_in_development` at `https://newscience.ac/api/mcp/drugs-in-development`
+- Beside it: [what 2027 brings for each disease](https://github.com/founden-bot/new-drugs-2027), and [what a paid pipeline report costs](https://github.com/founden-bot/biotech-database-prices/releases/tag/drug-pipeline-report)
 
 | Disease | Drugs | Companies | In Phase 3 |
 |---|---|---|---|
@@ -35,7 +36,7 @@
 | [Bile duct cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/bile-duct-cancer) | 90 | 64 | 16 |
 | [Bipolar disorder](https://github.com/founden-bot/drugs-in-development/releases/tag/bipolar-disorder) | 17 | 15 | 5 |
 | [Bladder cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/bladder-cancer) | 124 | 81 | 33 |
-| [Breast cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/breast-cancer) | 447 | 275 | 102 |
+| [Breast cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/breast-cancer) | 448 | 275 | 102 |
 | [Bronchiectasis](https://github.com/founden-bot/drugs-in-development/releases/tag/bronchiectasis) | 16 | 15 | 3 |
 | [C. difficile infection](https://github.com/founden-bot/drugs-in-development/releases/tag/c-difficile-infection) | 6 | 5 | 4 |
 | [C3 glomerulopathy](https://github.com/founden-bot/drugs-in-development/releases/tag/c3-glomerulopathy) | 7 | 8 | 2 |
@@ -150,7 +151,7 @@
 | [Opioid use disorder](https://github.com/founden-bot/drugs-in-development/releases/tag/opioid-use-disorder) | 9 | 9 | 0 |
 | [Osteoarthritis](https://github.com/founden-bot/drugs-in-development/releases/tag/osteoarthritis) | 65 | 58 | 28 |
 | [Osteoporosis](https://github.com/founden-bot/drugs-in-development/releases/tag/osteoporosis) | 9 | 7 | 3 |
-| [Ovarian cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/ovarian-cancer) | 309 | 201 | 37 |
+| [Ovarian cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/ovarian-cancer) | 310 | 201 | 37 |
 | [Pancreatic cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/pancreatic-cancer) | 329 | 220 | 37 |
 | [Parkinson's disease](https://github.com/founden-bot/drugs-in-development/releases/tag/parkinsons-disease) | 67 | 64 | 13 |
 | [Pattern hair loss](https://github.com/founden-bot/drugs-in-development/releases/tag/pattern-hair-loss) | 24 | 22 | 15 |
@@ -187,7 +188,7 @@
 | [Soft tissue sarcoma](https://github.com/founden-bot/drugs-in-development/releases/tag/soft-tissue-sarcoma) | 122 | 100 | 5 |
 | [Spinal muscular atrophy](https://github.com/founden-bot/drugs-in-development/releases/tag/spinal-muscular-atrophy) | 16 | 14 | 7 |
 | [Stargardt disease](https://github.com/founden-bot/drugs-in-development/releases/tag/stargardt-disease) | 14 | 14 | 3 |
-| [Stomach cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/stomach-cancer) | 256 | 163 | 36 |
+| [Stomach cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/stomach-cancer) | 255 | 163 | 35 |
 | [Stroke](https://github.com/founden-bot/drugs-in-development/releases/tag/stroke) | 61 | 57 | 19 |
 | [Systemic mastocytosis](https://github.com/founden-bot/drugs-in-development/releases/tag/systemic-mastocytosis) | 4 | 4 | 1 |
 | [Systemic sclerosis (scleroderma)](https://github.com/founden-bot/drugs-in-development/releases/tag/systemic-sclerosis) | 58 | 50 | 8 |
@@ -213,9 +214,9 @@
 
 | Company | Drugs | In Phase 3 |
 |---|---|---|
-| [AstraZeneca](https://github.com/founden-bot/drugs-in-development/releases/tag/company-astrazeneca) | 111 | 49 |
-| [Jiangsu Hengrui](https://github.com/founden-bot/drugs-in-development/releases/tag/company-jiangsu-hengrui) | 98 | 39 |
-| [Novartis](https://github.com/founden-bot/drugs-in-development/releases/tag/company-novartis) | 96 | 30 |
+| [AstraZeneca](https://github.com/founden-bot/drugs-in-development/releases/tag/company-astrazeneca) | 110 | 49 |
+| [Jiangsu Hengrui](https://github.com/founden-bot/drugs-in-development/releases/tag/company-jiangsu-hengrui) | 95 | 37 |
+| [Novartis](https://github.com/founden-bot/drugs-in-development/releases/tag/company-novartis) | 94 | 29 |
 | [Roche](https://github.com/founden-bot/drugs-in-development/releases/tag/company-roche) | 92 | 36 |
 | [Eli Lilly](https://github.com/founden-bot/drugs-in-development/releases/tag/company-eli-lilly) | 90 | 26 |
 | [Bristol Myers Squibb](https://github.com/founden-bot/drugs-in-development/releases/tag/company-bristol-myers-squibb) | 70 | 31 |
@@ -229,7 +230,7 @@
 | [CSPC Pharmaceutical](https://github.com/founden-bot/drugs-in-development/releases/tag/company-cspc-pharmaceutical) | 47 | 21 |
 | [Qilu Pharmaceutical](https://github.com/founden-bot/drugs-in-development/releases/tag/company-qilu-pharmaceutical) | 46 | 28 |
 | [Novo Nordisk](https://github.com/founden-bot/drugs-in-development/releases/tag/company-novo-nordisk) | 42 | 14 |
-| [Chia Tai Tianqing](https://github.com/founden-bot/drugs-in-development/releases/tag/company-chia-tai-tianqing) | 42 | 23 |
+| [Chia Tai Tianqing](https://github.com/founden-bot/drugs-in-development/releases/tag/company-chia-tai-tianqing) | 41 | 22 |
 | [Gilead Sciences](https://github.com/founden-bot/drugs-in-development/releases/tag/company-gilead-sciences) | 32 | 13 |
 | [Innovent Biologics](https://github.com/founden-bot/drugs-in-development/releases/tag/company-innovent-biologics) | 30 | 12 |
 | [Hansoh Pharma](https://github.com/founden-bot/drugs-in-development/releases/tag/company-hansoh-pharma) | 29 | 11 |

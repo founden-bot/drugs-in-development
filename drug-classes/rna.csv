@@ -1,0 +1,169 @@
+kind,drug,companies,furthest_phase,diseases,trials,patients,trial_numbers,next_trial_end,announced_next,last_news,page
+RNA drugs,inclisiran (KJX839),Novartis,3,Coronary artery disease (Phase 3); High cholesterol (Phase 3); High blood pressure (Phase 2),9,32663,NCT05030428 NCT05739383 NCT05360446 NCT04765657 NCT07102628 NCT05682378 NCT06597019 NCT06597006 NCT07610278,2027-01-16,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,olpasiran (AMG 890),Amgen,3,Coronary artery disease (Phase 3); High lipoprotein(a) (Phase 3),3,18703,NCT07136012 NCT05581303 NCT07293260,2028-03-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,lepodisiran (LY3819469),Eli Lilly,3,Coronary artery disease (Phase 3); High lipoprotein(a) (Phase 3),3,17618,NCT06292013 NCT07613294 NCT07914738,2027-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,zilebesiran (ALN-AGT01),Alnylam Pharmaceuticals,3,High blood pressure (Phase 3),2,11093,NCT07181109 NCT07553442,2028-04-01,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,pelacarsen (TQJ230),Novartis,3,Coronary artery disease (Phase 3); High lipoprotein(a) (Phase 3),2,8825,NCT04023552 NCT05646381,2030-03-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,plozasiran (ARO-APOC3),Arrowhead Pharmaceuticals,3,High triglycerides (Phase 3),5,3211,NCT06347133 NCT06822790 NCT06347003 NCT06347016 NCT06880770,2028-07,"May 2, 2027: FDA decision on Redemplo (plozasiran)",,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,"eplontersen (AKCEA-TTR-LRx, ION-682884, IONIS-TTR-LRx)",Ionis Pharmaceuticals; AstraZeneca,3,ATTR amyloidosis (Phase 3),4,3053,NCT04136171 NCT05667493 NCT05071300 NCT06194825,2029-08,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,nucresiran (ALN-TTRSC04),Alnylam Pharmaceuticals,3,ATTR amyloidosis (Phase 3),2,2399,NCT07052903 NCT07223203,2027-12-27,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-CIDEB,Regeneron,3,MASH (Phase 3),3,1978,NCT07854782 NCT07631637 NCT06836609,2027-08-17,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,AHB-137,Ausper Biopharma; Grand Theravac Life Sciences (Hangzhou); AusperBio Therapeutics,3,Hepatitis B (Phase 3),11,1802,NCT07246889 NCT07635186 NCT07069569 NCT07137910 NCT06829329 NCT07876856 NCT07897448 NCT07370207 NCT07654283 NCT06993480 NCT07600788,2027-06-20,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SYH2053,CSPC Pharmaceutical,3,High cholesterol (Phase 3),3,1795,NCT07421284 NCT07421297 NCT07465263,2027-12-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,QLC7401,Qilu Pharmaceutical,3,High cholesterol (Phase 3),5,1614,NCT07441317 NCT07444086 NCT07450378 NCT06750341 NCT07074236,2027-10-07,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,vutrisiran (ALN-TTRSC02),Alnylam Pharmaceuticals,3,ATTR amyloidosis (Phase 3),2,1355,NCT06679946 NCT04153149,2028-03-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,cemdisiran (ALN-CC5),Regeneron,3,Geographic atrophy (Phase 3); Myasthenia gravis (Phase 3),2,1263,NCT06541704 NCT05070858,2028-07-31,,"November 18, 2026: FDA decision on Livsayis (cemdisiran): approved",https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,farabursen (CYX082),Novartis,3,Polycystic kidney disease (Phase 3),1,966,NCT07981012,2030-06-28,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,HRS-5635,Jiangsu Hengrui,3,Hepatitis B (Phase 3),2,909,NCT07606950 NCT06425341,2026-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,olezarsen (ISIS 678354),Ionis Pharmaceuticals,3,High triglycerides (Phase 3),1,885,NCT05681351,2027-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,imetelstat (GRN163L),Geron,3,Myelodysplastic syndromes (Phase 3); Myelofibrosis (Phase 3),3,646,NCT04576156 NCT02598661 NCT05371964,2027-02,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,OT-101,Oncotelic,3,Pancreatic cancer (Phase 3); Mesothelioma (Phase 2),2,518,NCT06079346 NCT05425576,2028-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,fitusiran (SAR439774),Sanofi,3,Hemophilia A (Phase 3); Hemophilia B (Phase 3),4,489,NCT03754790 NCT05662319 NCT07285460 NCT03974113,2027-03-25,Some time in 2027: Phase 3 results of fitusiran,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,sefaxersen (RO7434656),Roche,3,IgA nephropathy (Phase 3),1,459,NCT05797610,2028-05-25,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,"fazirsiran (TAK-999, ARO-AAT, ADS-001)",Takeda,3,Alpha-1 antitrypsin deficiency (Phase 3),3,410,NCT05899673 NCT05677971 NCT06165341,2028-08-26,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,NIO752,Novartis,3,Progressive supranuclear palsy (Phase 3); Frontotemporal dementia (Phase 2); Alzheimer's disease (Phase 1),3,386,NCT07498426 NCT07868328 NCT05469360,2029-04-13,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,delpacibart braxlosiran (AOC 1020),Avidity Biosciences,3,FSHD (facioscapulohumeral muscular dystrophy) (Phase 3),3,374,NCT07038200 NCT05747924 NCT06547216,2028-05,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,del-desiran (AOC 1001),Avidity Biosciences,3,Myotonic dystrophy (Phase 3),2,358,NCT07008469 NCT06411288,2030-10,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,zorevunersen (STK-001),Stoke Therapeutics,3,Dravet syndrome (Phase 3),4,330,NCT06872125 NCT04740476 NCT07982611 NCT07989137,2027-03,Third quarter of 2027: Phase 3 results of zorevunersen,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,zeleciment basivarsen (DYNE-101),Dyne Therapeutics,3,Myotonic dystrophy (Phase 3),2,277,NCT07486934 NCT05481879,2028-07,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,obudanersen (ION582),Ionis Pharmaceuticals,3,Angelman syndrome (Phase 3),3,257,NCT06914609 NCT07782827 NCT05127226,2027-08,Second half of 2027: Phase 3 results of Obudanersen,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,sapablursen (ONO-0530),Ono Pharmaceutical,3,Polycythemia vera (Phase 3),1,250,NCT07429266,2028-09,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,AG-236,Agios Pharmaceuticals,3,Polycythemia vera (Phase 3),1,245,NCT07859423,2030-08,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,nusinersen (BIIB058),Biogen,3,Spinal muscular atrophy (Phase 3),3,238,NCT04729907 NCT05067790 NCT06555419,2027-09-24,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ADX-324,ADARx Pharmaceuticals,3,Hereditary angioedema (Phase 3),3,233,NCT06960213 NCT07428499 NCT05691361,2027-11-30,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,salanersen (BIIB115),Biogen,3,Spinal muscular atrophy (Phase 3),4,224,NCT07444476 NCT07444450 NCT07221669 NCT05575011,2028-06-23,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,zeleciment rostudirsen (DYNE-251),Dyne Therapeutics,3,Duchenne muscular dystrophy (Phase 3),2,176,NCT07608432 NCT05524883,2030-12,"January 21, 2027: FDA decision on Zeleciment rostudirsen",,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,"donidalorsen (ISIS 721744, IONIS-PKK-LRx)",Ionis Pharmaceuticals,3,Hereditary angioedema (Phase 3),2,174,NCT05392114 NCT07298447,2027-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,rugonersen,OHB Pediatrics,3,Angelman syndrome (Phase 3),1,165,NCT07605429,2029-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,eteplirsen (AVI-4658),Sarepta Therapeutics,3,Duchenne muscular dystrophy (Phase 3),1,160,NCT03992430,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,tofersen (BIIB067),Biogen,3,ALS (Phase 3),1,158,NCT04856982,2028-05-25,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,"zodasiran (ARO-ANG3, VSA003)",Arrowhead Pharmaceuticals; Visirna Therapeutics HK,3,High cholesterol (Phase 3),3,126,NCT07037771 NCT06712771 NCT07473843,2027-08-20,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,delpacibart zotadirsen (AOC 1044),Avidity Biosciences,3,Duchenne muscular dystrophy (Phase 3),2,109,NCT07587242 NCT06244082,2027-04-30,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ION363,Ionis Pharmaceuticals,3,ALS (Phase 3),1,89,NCT04768972,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,viltolarsen (NS-065/NCNP-01),NS Pharma,3,Duchenne muscular dystrophy (Phase 3),1,74,NCT04768062,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,sepofarsen (QR-110),ProQR Therapeutics; Laboratoires Thea,3,Leber congenital amaurosis (Phase 3),2,68,NCT03913143 NCT06891443,2027-11,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,bepirovirsen (GSK3228836),GSK,2,Hepatitis B (Phase 2); HIV (Phase 2),5,932,NCT04954859 NCT06537414 NCT06497504 NCT07905157 NCT07168356,2027-03-17,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,danvatirsen (AZD9150),AstraZeneca,2,Non-small cell lung cancer (Phase 2); Bladder cancer (Phase 1),3,820,NCT03334617 NCT03819465 NCT02546661,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,"elebsiran (VIR-2218, BRII-835)",Brii Biosciences; Vir Biotechnology,2,Hepatitis B (Phase 2),3,644,NCT06650852 NCT04856085 NCT06491563,2028-09,First quarter of 2027: Phase 3 results of elebsiran and tobevibart,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,HRS-7249,Jiangsu Hengrui,2,High triglycerides (Phase 2),2,519,NCT07799688 NCT07308392,2027-06,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,CDR132L,Novo Nordisk,2,Heart failure (Phase 2),4,464,NCT06979362 NCT06979375 NCT07656454 NCT07973524,2026-12-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ARO-INHBE,Arrowhead Pharmaceuticals,2,MASH (Phase 2); Obesity (Phase 2); Type 2 diabetes (Phase 2),2,442,NCT07859813 NCT06700538,2027-10-15,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,diranersen (BIIB080),Biogen,2,Alzheimer's disease (Phase 2),1,416,NCT05399888,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,IBI3016,Innovent Biologics,2,High blood pressure (Phase 2),3,412,NCT07352969 NCT07556796 NCT07838220,2027-01-30,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ADX-038,ADARx Pharmaceuticals,2,Geographic atrophy (Phase 2); IgA nephropathy (Phase 2); PNH (paroxysmal nocturnal hemoglobinuria) (Phase 2),4,405,NCT06990269 NCT06989359 NCT05876312 NCT07522099,2028-03-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,WVE-007,Wave Life Sciences USA,2,Obesity (Phase 2),1,400,NCT06842186,2027-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,WGI-0301,Zhejiang Haichang Biotech,2,Kidney cancer (Phase 2); Liver cancer (Phase 2),3,370,NCT07494435 NCT07540832 NCT06309485,2026-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,tonlamarsen,Kardigan,2,High blood pressure (Phase 2),2,346,NCT06864104 NCT07511361,2026-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-PNP,Regeneron,2,MASH (Phase 2),2,340,NCT07527910 NCT05648214,2027-08-20,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,tominersen (RO7234292),Roche,2,Huntington's disease (Phase 2),1,301,NCT05686551,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,BB-031 (DTRI-031),Basking Biosciences,2,Stroke (Phase 2),2,300,NCT06226805 NCT07202663,2027-06,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,HRS-9563,Jiangsu Hengrui,2,High blood pressure (Phase 2),2,298,NCT07297797 NCT07117474,2026-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,APL-3007,Apellis Pharmaceuticals,2,Geographic atrophy (Phase 2),1,240,NCT07215390,2027-06-25,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,STX-003,Strand Therapeutics,2,Melanoma (Phase 2); Non-small cell lung cancer (Phase 2),1,220,NCT07751042,2030-07-17,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,Kylo-12,Kylonova (Xiamen) Biopharma,2,High triglycerides (Phase 2),2,210,NCT07990671 NCT06783881,2028-10,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,BW-20507,Shanghai Argo Biopharmaceutical,2,Hepatitis B (Phase 2),1,209,NCT07135349,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,Kylo-11,Kylonova (Xiamen) Biopharma,2,High lipoprotein(a) (Phase 2),1,204,NCT07327840,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,HRS-5632,Jiangsu Hengrui,2,High lipoprotein(a) (Phase 2),1,203,NCT07185776,2027-04,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,RBD1119,Ribocure Pharmaceuticals,2,Coronary artery disease (Phase 2),1,200,NCT07884136,2027-09-30,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,WVE-N531,Wave Life Sciences USA,2,Duchenne muscular dystrophy (Phase 2),2,200,NCT07209332 NCT04906460,2029-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-ANG3,Regeneron,2,Chronic kidney disease (Phase 2); Type 2 diabetes (Phase 2),1,195,NCT07271186,2028-10-13,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,mRNA-2808,Moderna,2,Multiple myeloma (Phase 2),1,190,NCT07116616,2030-06-17,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,olaptesed pegol (NOX-A12),TME Pharma,2,Glioblastoma (Phase 2); Pancreatic cancer (Phase 2),2,177,NCT04121455 NCT04901741,2028-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ultevursen,Laboratoires Thea,2,Hearing loss (Phase 2); Retinitis pigmentosa (Phase 2); Usher syndrome (Phase 2),2,162,NCT06627179 NCT07796646,2028-07,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ARO-MAPT-SC,Arrowhead Pharmaceuticals,2,Alzheimer's disease (Phase 2); Frontotemporal dementia (Phase 2); Progressive supranuclear palsy (Phase 2),1,160,NCT07221344,2027-06,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,OLX72021,Olix Pharmaceuticals,2,Pattern hair loss (Phase 2),1,158,NCT07327359,2027-09,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,vortosiran,Ribocure Pharmaceuticals,2,Atrial fibrillation (Phase 2),1,150,NCT07870889,2028-07-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ARO-ALK7,Arrowhead Pharmaceuticals,2,Obesity (Phase 2); Type 2 diabetes (Phase 2),1,141,NCT06937203,2027-02,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SHJ002,Sunhawk Vision Biotech,2,Myopia (Phase 2),1,140,NCT06579287,2026-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-4324,Alnylam Pharmaceuticals,2,Obesity (Phase 2); Type 2 diabetes (Phase 2),2,129,NCT06845202 NCT07465224,2027-05-28,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ENTR-601,Entrada Therapeutics,2,Duchenne muscular dystrophy (Phase 2),3,128,NCT07682129 NCT07037862 NCT07038824,2029-03-01,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,RCT2100,ReCode Therapeutics,2,Cystic fibrosis (Phase 2),1,128,NCT06237335,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-HSD,Regeneron,2,MASH (Phase 2),1,120,NCT05519475,2028-04-27,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,mivelsiran (ALN-APP),Alnylam Pharmaceuticals,2,Alzheimer's disease (Phase 2),2,118,NCT07636811 NCT05231785,2029-01-11,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-6400,Alnylam Pharmaceuticals,2,HHT (hereditary hemorrhagic telangiectasia) (Phase 2); Von Willebrand disease (Phase 2),2,113,NCT06659640 NCT07575308,2027-06-30,February 2027: Phase 2 results of ALN-6400,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,BP1001 (L-Grb-2),Bio-Path,2,Acute myeloid leukemia (AML) (Phase 2),1,108,NCT02781883,2027-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SRSD107,Sirius Therapeutics,2,Coronary artery disease (Phase 2); Peripheral artery disease (Phase 2),1,104,NCT07318155,2027-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,PGN-EDODM1,PepGen,2,Myotonic dystrophy (Phase 2),2,102,NCT06667453 NCT07220603,2028-01,First half of 2027: Phase 2 results of PGN-EDODM1,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,VX-670,Vertex,2,Myotonic dystrophy (Phase 2),2,91,NCT06185764 NCT06926621,2027-02-02,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SRSD216,Sirius Therapeutics,2,High lipoprotein(a) (Phase 2),1,84,NCT07172646,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,RIG-101,RIGImmune,2,Asthma (Phase 2),1,82,NCT07488897,2027-02,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SRP-1003,Sarepta Therapeutics,2,Myotonic dystrophy (Phase 2),1,78,NCT06138743,2026-12-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ION775,Ionis Pharmaceuticals,2,High triglycerides (Phase 2),1,72,NCT07604974,2027-09,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SGB-9768,Suzhou Sanegene Bio,2,C3 glomerulopathy (Phase 2); IgA nephropathy (Phase 2); PNH (paroxysmal nocturnal hemoglobinuria) (Phase 2),2,69,NCT06786338 NCT07796256,2026-12-29,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SLN124,Silence Therapeutics,2,Polycythemia vera (Phase 2),1,69,NCT05499013,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,VO659,Vico Therapeutics B. V,2,Huntington's disease (Phase 2),1,68,NCT05822908,2028-04-01,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SPL84,SpliSense,2,Cystic fibrosis (Phase 2),1,64,NCT06429176,2027-10-01,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,QLS7305,Qilu Pharmaceutical,2,C3 glomerulopathy (Phase 2); IgA nephropathy (Phase 2); Membranous nephropathy (Phase 2),1,60,NCT07730632,2028-08-10,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,solbinsiran (LY3561774),Eli Lilly,2,High triglycerides (Phase 2),1,60,NCT07269210,2027-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SRP-1001 (ARO-DUX4),Sarepta Therapeutics,2,FSHD (facioscapulohumeral muscular dystrophy) (Phase 2),1,60,NCT06131983,2028-12-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ATX-01,ARTHEx Biotech S.L,2,Myotonic dystrophy (Phase 2),1,56,NCT06300307,2027-07,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,LTX-002,Leal Therapeutics,2,ALS (Phase 2),1,56,NCT07660614,2031-06,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-SOD,Regeneron,2,ALS (Phase 2),1,54,NCT06351592,2032-03-21,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,BO-112,Highlight Therapeutics,2,Basal cell carcinoma (Phase 2),1,50,NCT06422936,2026-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ETH47,Ethris,2,Asthma (Phase 2),1,50,NCT07059767,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,WVE-006,Wave Life Sciences USA,2,Alpha-1 antitrypsin deficiency (Phase 2),1,48,NCT06405633,2027-09,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALXN2030,AstraZeneca,2,Kidney transplant rejection (Phase 2),1,47,NCT06744647,2027-10-11,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,brogidirsen (NS-089/NCNP-02),NS Pharma; Nippon Shinyaku,2,Duchenne muscular dystrophy (Phase 2),3,46,NCT05996003 NCT07943598 NCT05135663,2027-02-26,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,RBD5044,Ribotek Biopharmaceuticals (Shandong),2,High triglycerides (Phase 2),1,40,NCT07587788,2027-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,STX-001,Strand Therapeutics,2,Breast cancer (Phase 2); Melanoma (Phase 2); Triple-negative breast cancer (Phase 2),1,39,NCT06249048,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ATR 1072,Atrium Therapeutics,2,Hypertrophic cardiomyopathy (Phase 2),1,37,NCT07738107,2028-05,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ARO-RAGE,Arrowhead Pharmaceuticals,2,Asthma (Phase 2),1,36,NCT07241546,2027-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,BMN 351,BioMarin Pharmaceutical,2,Duchenne muscular dystrophy (Phase 2),2,36,NCT06280209 NCT07573631,2027-04-14,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ARCT-032,Arcturus Therapeutics,2,Cystic fibrosis (Phase 2),1,33,NCT06747858,2027-06,Second quarter of 2027: Phase 2 results of ARCT-032,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,RBD4059,Ribocure Pharmaceuticals,2,Coronary artery disease (Phase 2),1,30,NCT06717074,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,nedosiran (DCR-PHXC),Novo Nordisk,2,Chronic kidney disease (Phase 2),1,28,NCT04580420,2031-12-30,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ER2001,ExoRNA Bioscience,2,Huntington's disease (Phase 2),1,27,NCT07339514,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,VX-522,Vertex,2,Cystic fibrosis (Phase 2),1,26,NCT05668741,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,BW-20805,Shanghai Argo Biopharmaceutical,2,Hereditary angioedema (Phase 2),1,25,NCT06846398,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-CFB,Regeneron,2,PNH (paroxysmal nocturnal hemoglobinuria) (Phase 2),1,24,NCT07187401,2029-11-29,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,EDP167,Eddingpharm (Zhuhai),2,High cholesterol (Phase 2),1,21,NCT07489209,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,NS-050/NCNP-03,NS Pharma,2,Duchenne muscular dystrophy (Phase 2),1,20,NCT06053814,2028-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,VP-001,PYC Therapeutics,2,Retinitis pigmentosa (Phase 2),1,17,NCT06852963,2028-03-08,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,RBD1016,Ribocure Pharmaceuticals,2,Hepatitis D (Phase 2),1,14,NCT06649266,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,QR-1123,ProQR Therapeutics,2,Retinitis pigmentosa (Phase 2),1,11,NCT04123626,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,renadirsen (DS-5141b),Daiichi Sankyo,2,Duchenne muscular dystrophy (Phase 2),1,8,NCT04433234,2027-01-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,CLDN6 modRNA-LPX,BioNTech,1,Endometrial cancer (Phase 1); Non-small cell lung cancer (Phase 1),1,214,NCT04503278,2028-08,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,CLDN6 uRNA-LPX,BioNTech,1,Endometrial cancer (Phase 1); Non-small cell lung cancer (Phase 1); Ovarian cancer (Phase 1); Stomach cancer (Phase 1),1,214,NCT04503278,2028-08,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,PYC-003,PYC Therapeutics,1,Polycystic kidney disease (Phase 1),1,166,NCT06714006,2028-11,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-BCAT,Alnylam Pharmaceuticals,1,Liver cancer (Phase 1),1,158,NCT06600321,2027-09-30,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,LY3962681,Eli Lilly,1,Parkinson's disease (Phase 1),1,124,NCT06565195,2030-07-23,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,LY3849891,Eli Lilly,1,MASH (Phase 1),1,115,NCT05395481,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,CMS-D008,Shenzhen Kangzhe Biotechnology,1,Obesity (Phase 1),1,110,NCT07518589,2027-11-24,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,BP1002 (L-Bcl-2),Bio-Path,1,Acute myeloid leukemia (AML) (Phase 1); Chronic lymphocytic leukemia (CLL) (Phase 1); Follicular lymphoma (Phase 1); Mantle cell lymphoma (Phase 1); T-cell lymphoma (Phase 1),2,78,NCT05190471 NCT04072458,2027-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-5288,Alnylam Pharmaceuticals,1,Alzheimer's disease (Phase 1),1,75,NCT07214727,2030-03-06,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ABBV-619 (CPTX2309),Capstan Therapeutics,1,Lupus (Phase 1); Rheumatoid arthritis (Phase 1),1,73,NCT06917742,2027-11,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,MT-303,Myeloid Therapeutics,1,Liver cancer (Phase 1),1,70,NCT06478693,2027-12-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,QRL-201,QurAlis,1,ALS (Phase 1),1,69,NCT05633459,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,DNL628,Denali Therapeutics,1,Alzheimer's disease (Phase 1),1,68,NCT07328451,2027-02,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-HTT02,Alnylam Pharmaceuticals,1,Huntington's disease (Phase 1),1,66,NCT06585449,2028-07-05,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SG12,SicaGene BioScience,1,Hepatitis B (Phase 1),1,64,NCT07983053,2027-01-12,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,CBP-4888,Comanche Biopharma,1,High blood pressure (Phase 1),1,60,NCT07282171,2027-03-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,MT-304,Myeloid Therapeutics,1,Bile duct cancer (Phase 1); Breast cancer (Phase 1); Colorectal cancer (Phase 1); Endometrial cancer (Phase 1); Esophageal cancer (Phase 1); Non-small cell lung cancer (Phase 1); Ovarian cancer (Phase 1); Stomach cancer (Phase 1),1,60,NCT07334119,2027-01-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,Apo-Si-K170A-C76,Interna Therapeutics,1,COVID-19 (Phase 1),1,56,NCT07095049,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,LY3954068,Eli Lilly,1,Alzheimer's disease (Phase 1),1,56,NCT06297590,2028-07,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,AIR-001,AIRNA,1,Alpha-1 antitrypsin deficiency (Phase 1),1,54,NCT07431112,2028-11,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,BP1001-A,Bio-Path,1,Endometrial cancer (Phase 1); Ovarian cancer (Phase 1),1,50,NCT04196257,2027-07,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,AMX0114,Amylyx Pharmaceuticals,1,ALS (Phase 1),1,48,NCT06665165,2027-02,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,CITY-RBP4,City Therapeutics,1,Stargardt disease (Phase 1),1,48,NCT07836452,2028-02,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,MT-302,Myeloid Therapeutics,1,Breast cancer (Phase 1); Colorectal cancer (Phase 1); Esophageal cancer (Phase 1); Non-small cell lung cancer (Phase 1); Ovarian cancer (Phase 1); Pancreatic cancer (Phase 1); Stomach cancer (Phase 1); Triple-negative breast cancer (Phase 1),1,48,NCT05969041,2027-08-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ABX1100,Aro Biotherapeutics,1,Pompe disease (Phase 1),1,46,NCT06109948,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ALN-SNCA,Regeneron,1,Parkinson's disease (Phase 1),1,46,NCT07216066,2029-06-07,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SGB-7342,Suzhou Sanegene Bio,1,Obesity (Phase 1),1,45,NCT07324850,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,JAR-2203,Beijing Jiake Ruikang Pharmaceutical Technology,1,High lipoprotein(a) (Phase 1),1,44,NCT07937254,2027-07-30,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,mRNA-4106,Moderna,1,Melanoma (Phase 1),1,42,NCT06880549,2027-08-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,mRNA-4200,Moderna,1,Melanoma (Phase 1),1,42,NCT06880549,2027-08-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,VLPONC-01,VLP Therapeutics,1,Head and neck cancer (Phase 1),1,41,NCT06736379,2027-12-30,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,NI112,Sachi Bioworks,1,ALS (Phase 1),1,40,NCT07906665,2028-03-01,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,HN2301,Shenzhen MagicRNA Biotechnology,1,Lupus (Phase 1); Myasthenia gravis (Phase 1); Rheumatoid arthritis (Phase 1); Systemic sclerosis (scleroderma) (Phase 1),2,36,NCT06801119 NCT07556120,2027-05-31,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SRP-1005,Sarepta Therapeutics,1,Huntington's disease (Phase 1),1,32,NCT07536061,2027-11-30,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ATL-101,Arexera Therapeutics,1,Huntington's disease (Phase 1),1,30,NCT07990424,2028-11,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,SRN001,siRNAgen Therapeutics,1,Idiopathic pulmonary fibrosis (Phase 1),1,30,NCT07407543,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,ADX-850,ADARx Pharmaceuticals,1,High blood pressure (Phase 1),1,28,NCT06205628,,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,DYNE-302,Dyne Therapeutics,1,FSHD (facioscapulohumeral muscular dystrophy) (Phase 1),1,27,NCT07973342,2028-07,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,RXIM002,RiboX Therapeutics,1,Immune thrombocytopenia (Phase 1),1,27,NCT07765966,2028-06-30,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,DSL101,DSciLab,1,Wilson disease (Phase 1),1,18,NCT07240896,2028-04,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,mRNA-4203,Immatics US,1,Melanoma (Phase 1); Soft tissue sarcoma (Phase 1),1,15,NCT06946225,2029-08,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,TI-0032-III,Therorna,1,Lupus (Phase 1); Myositis (Phase 1); Sjögren's syndrome (Phase 1); Systemic sclerosis (scleroderma) (Phase 1),1,12,NCT07413341,2027-05-01,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,HTX-001,Haya Therapeutics,1,Hypertrophic cardiomyopathy (Phase 1),1,10,NCT07867288,2027-03,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,Arnovie101,Circunited BioPharma (Shenzhen),1,Lupus (Phase 1),1,5,NCT07629596,2027-05-30,,,https://newscience.ac/fda-approved-rna-drugs
+RNA drugs,RG6496,Roche,1,Huntington's disease (Phase 1),1,3,NCT07246941,,,,https://newscience.ac/fda-approved-rna-drugs

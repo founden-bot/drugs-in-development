@@ -11,6 +11,21 @@
 - As a report on one disease or target, PDF, PowerPoint and Excel, $149: [choose one, or read a whole one free](https://newscience.ac/pipeline-reports)
 - Beside it: [what 2027 brings for each disease](https://github.com/founden-bot/new-drugs-2027), and [what a paid pipeline report costs](https://github.com/founden-bot/biotech-database-prices/releases/tag/drug-pipeline-report)
 
+## By kind of drug
+
+Every drug of one modality in company-led Phase 1 to 3 trials, with free CSVs, free one-slide PowerPoint landscapes and full $149 reports (PDF, slides and Excel):
+
+| Kind of drug | Drugs | Companies | In Phase 3 | Files |
+|---|---|---|---|---|
+| [Antibody-drug conjugates](https://newscience.ac/fda-approved-antibody-drug-conjugates) | 216 | 111 | 70 | [CSV](drug-classes/conjugates.csv) · [Free slide](https://newscience.ac/fda-approved-antibody-drug-conjugates/slide.pptx) · [Report ($149)](https://newscience.ac/fda-approved-antibody-drug-conjugates#report) |
+| [Bispecific antibodies](https://newscience.ac/fda-approved-bispecific-antibodies) | 226 | 120 | 69 | [CSV](drug-classes/bispecifics.csv) · [Free slide](https://newscience.ac/fda-approved-bispecific-antibodies/slide.pptx) · [Report ($149)](https://newscience.ac/fda-approved-bispecific-antibodies#report) |
+| [RNA drugs](https://newscience.ac/fda-approved-rna-drugs) | 168 | 99 | 43 | [CSV](drug-classes/rna.csv) · [Free slide](https://newscience.ac/fda-approved-rna-drugs/slide.pptx) · [Report ($149)](https://newscience.ac/fda-approved-rna-drugs#report) |
+| [Therapeutic radiopharmaceuticals](https://newscience.ac/fda-approved-radiopharmaceuticals) | 81 | 52 | 14 | [CSV](drug-classes/radiopharmaceuticals.csv) · [Free slide](https://newscience.ac/fda-approved-radiopharmaceuticals/slide.pptx) · [Report ($149)](https://newscience.ac/fda-approved-radiopharmaceuticals#report) |
+| [Gene therapies](https://newscience.ac/fda-approved-gene-therapies) | 194 | 134 | 40 | [CSV](drug-classes/gene-therapies.csv) · [Free slide](https://newscience.ac/fda-approved-gene-therapies/slide.pptx) · [Report ($149)](https://newscience.ac/fda-approved-gene-therapies#report) |
+| [Cell therapies](https://newscience.ac/drugs-in-development/cell-therapies) | 447 | 288 | 57 | [CSV](drug-classes/cell-therapies.csv) · [Free slide](https://newscience.ac/drugs-in-development/cell-therapies/slide.pptx) · [Report ($149)](https://newscience.ac/drugs-in-development/cell-therapies#report) |
+
+By program: `https://newscience.ac/api/v1/drugs-in-development?kind=conjugates` (or `bispecifics`, `rna`, `radiopharmaceuticals`, `gene-therapies`, `cell-therapies`, JSON or `&format=csv`), free, no key.
+
 | Disease | Drugs | Companies | In Phase 3 |
 |---|---|---|---|
 | [Achondroplasia](https://github.com/founden-bot/drugs-in-development/releases/tag/achondroplasia) | 8 | 6 | 5 |

@@ -214,6 +214,8 @@
 
 ## By target: what the drugs act on
 
+[Which targets are the most crowded, and in which diseases](https://newscience.ac/blog/most-crowded-drug-targets-2026).
+
 | Target | Drugs | Companies | In Phase 3 |
 |---|---|---|---|
 | [CD19](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd19) | 102 | 76 | 14 |

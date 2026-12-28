@@ -4,9 +4,10 @@
 
 - [Choose a disease on the site](https://newscience.ac/drugs-in-development), with a free file for each
 - [Choose a target](https://newscience.ac/drugs-in-development/targets), such as GLP-1 or KRAS, with a free file for each
+- [As one PowerPoint slide](https://newscience.ac/competitive-landscape-slides) for your own deck, free, for each disease and target
 - By program: `https://newscience.ac/api/v1/drugs-in-development?disease=iga-nephropathy` or `?target=glp-1` (JSON, or CSV with `&format=csv`), free, no key
 - In Claude or ChatGPT: the tool `get_drugs_in_development` at `https://newscience.ac/api/mcp/drugs-in-development`
-- As a report on one disease or target, PDF and Excel, $149: [choose one, or read a whole one free](https://newscience.ac/pipeline-reports)
+- As a report on one disease or target, PDF, PowerPoint and Excel, $149: [choose one, or read a whole one free](https://newscience.ac/pipeline-reports)
 - Beside it: [what 2027 brings for each disease](https://github.com/founden-bot/new-drugs-2027), and [what a paid pipeline report costs](https://github.com/founden-bot/biotech-database-prices/releases/tag/drug-pipeline-report)
 
 | Disease | Drugs | Companies | In Phase 3 |

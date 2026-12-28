@@ -1,10 +1,12 @@
-# Drugs in development, by disease: which companies test what, and how far each is
+# Drugs in development, by disease and by target: which companies test what, and how far each is
 
 **For 198 diseases: every drug that companies test in people, with the company, the phase, the trials and the day the next one ends.** ClinicalTrials.gov holds the trials but not this list: one drug can stand there under its code, its name and its dose. We read each trial and put them together. Last read on December 28, 2026.
 
 - [Choose a disease on the site](https://newscience.ac/drugs-in-development), with a free file for each
-- By program: `https://newscience.ac/api/v1/drugs-in-development?disease=iga-nephropathy` (JSON, or CSV with `&format=csv`), free, no key
+- [Choose a target](https://newscience.ac/drugs-in-development/targets), such as GLP-1 or KRAS, with a free file for each
+- By program: `https://newscience.ac/api/v1/drugs-in-development?disease=iga-nephropathy` or `?target=glp-1` (JSON, or CSV with `&format=csv`), free, no key
 - In Claude or ChatGPT: the tool `get_drugs_in_development` at `https://newscience.ac/api/mcp/drugs-in-development`
+- As a report on one disease or target, PDF and Excel, $149: [choose one, or read a whole one free](https://newscience.ac/pipeline-reports)
 - Beside it: [what 2027 brings for each disease](https://github.com/founden-bot/new-drugs-2027), and [what a paid pipeline report costs](https://github.com/founden-bot/biotech-database-prices/releases/tag/drug-pipeline-report)
 
 | Disease | Drugs | Companies | In Phase 3 |
@@ -208,6 +210,98 @@
 | [Wet macular degeneration](https://github.com/founden-bot/drugs-in-development/releases/tag/wet-macular-degeneration) | 33 | 32 | 13 |
 | [Wilson disease](https://github.com/founden-bot/drugs-in-development/releases/tag/wilson-disease) | 7 | 7 | 1 |
 
+## By target: what the drugs act on
+
+| Target | Drugs | Companies | In Phase 3 |
+|---|---|---|---|
+| [CD19](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd19) | 102 | 76 | 14 |
+| [PD-1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pd-1) | 89 | 67 | 48 |
+| [EGFR](https://github.com/founden-bot/drugs-in-development/releases/tag/target-egfr) | 81 | 71 | 33 |
+| [GLP-1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-glp-1) | 69 | 56 | 37 |
+| [VEGF](https://github.com/founden-bot/drugs-in-development/releases/tag/target-vegf) | 64 | 64 | 37 |
+| [BCMA](https://github.com/founden-bot/drugs-in-development/releases/tag/target-bcma) | 63 | 48 | 19 |
+| [HER2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-her2) | 51 | 46 | 27 |
+| [KRAS](https://github.com/founden-bot/drugs-in-development/releases/tag/target-kras) | 50 | 42 | 17 |
+| [CD3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd3) | 48 | 34 | 4 |
+| [CD20](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd20) | 45 | 35 | 21 |
+| [Complement](https://github.com/founden-bot/drugs-in-development/releases/tag/target-complement) | 43 | 35 | 24 |
+| [JAK](https://github.com/founden-bot/drugs-in-development/releases/tag/target-jak) | 41 | 34 | 24 |
+| [PSMA](https://github.com/founden-bot/drugs-in-development/releases/tag/target-psma) | 36 | 31 | 9 |
+| [PD-L1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pd-l1) | 34 | 35 | 16 |
+| [MET](https://github.com/founden-bot/drugs-in-development/releases/tag/target-met) | 34 | 34 | 11 |
+| [PI3K](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pi3k) | 27 | 25 | 9 |
+| [DNA repair](https://github.com/founden-bot/drugs-in-development/releases/tag/target-dna-repair) | 27 | 19 | 2 |
+| [PARP](https://github.com/founden-bot/drugs-in-development/releases/tag/target-parp) | 26 | 25 | 7 |
+| [BTK](https://github.com/founden-bot/drugs-in-development/releases/tag/target-btk) | 26 | 25 | 15 |
+| [CTLA-4](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ctla-4) | 25 | 24 | 13 |
+| [FGFR](https://github.com/founden-bot/drugs-in-development/releases/tag/target-fgfr) | 25 | 23 | 8 |
+| [Androgen receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-androgen-receptor) | 25 | 23 | 11 |
+| [IL-4 and IL-13](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-4-il-13) | 25 | 24 | 15 |
+| [Muscarinic receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-muscarinic) | 25 | 21 | 11 |
+| [CDK4 and CDK6](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cdk4-6) | 23 | 22 | 12 |
+| [FLT3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-flt3) | 22 | 21 | 7 |
+| [RAF and MEK](https://github.com/founden-bot/drugs-in-development/releases/tag/target-raf-mek) | 21 | 15 | 11 |
+| [5-HT2A](https://github.com/founden-bot/drugs-in-development/releases/tag/target-5-ht2a) | 21 | 18 | 13 |
+| [GIP](https://github.com/founden-bot/drugs-in-development/releases/tag/target-gip) | 20 | 19 | 11 |
+| [AKT and mTOR](https://github.com/founden-bot/drugs-in-development/releases/tag/target-akt-mtor) | 20 | 18 | 8 |
+| [GPRC5D](https://github.com/founden-bot/drugs-in-development/releases/tag/target-gprc5d) | 20 | 18 | 6 |
+| [KIT](https://github.com/founden-bot/drugs-in-development/releases/tag/target-kit) | 19 | 16 | 8 |
+| [Claudin 18.2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cldn18-2) | 19 | 17 | 9 |
+| [B7-H3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-b7-h3) | 19 | 24 | 7 |
+| [Estrogen receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-estrogen-receptor) | 19 | 17 | 14 |
+| [TGF-beta](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tgf-beta) | 19 | 20 | 7 |
+| [TSLP](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tslp) | 19 | 20 | 9 |
+| [GPC3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-gpc3) | 18 | 16 | 1 |
+| [MAGE, PRAME and NY-ESO-1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-mage-prame) | 18 | 10 | 3 |
+| [IL-17](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-17) | 18 | 17 | 9 |
+| [TROP2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-trop2) | 17 | 20 | 6 |
+| [CD73 and adenosine](https://github.com/founden-bot/drugs-in-development/releases/tag/target-adenosine) | 17 | 13 | 4 |
+| [Toll-like receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-toll-like-receptors) | 17 | 17 | 4 |
+| [Amylin](https://github.com/founden-bot/drugs-in-development/releases/tag/target-amylin) | 16 | 13 | 7 |
+| [4-1BB](https://github.com/founden-bot/drugs-in-development/releases/tag/target-4-1bb) | 16 | 14 | 2 |
+| [CD38](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd38) | 16 | 15 | 10 |
+| [DLL3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-dll3) | 16 | 17 | 5 |
+| [IL-2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-2) | 16 | 15 | 2 |
+| [APRIL and BAFF](https://github.com/founden-bot/drugs-in-development/releases/tag/target-april-baff) | 16 | 16 | 8 |
+| [Opioid receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-opioid-receptors) | 16 | 15 | 5 |
+| [Myostatin and activin](https://github.com/founden-bot/drugs-in-development/releases/tag/target-myostatin-activin) | 15 | 11 | 3 |
+| [TIGIT](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tigit) | 15 | 15 | 6 |
+| [CD40](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd40) | 15 | 14 | 4 |
+| [HER3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-her3) | 15 | 15 | 6 |
+| [BCL-2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-bcl-2) | 15 | 12 | 6 |
+| [Nectin-4](https://github.com/founden-bot/drugs-in-development/releases/tag/target-nectin-4) | 15 | 13 | 3 |
+| [HDAC](https://github.com/founden-bot/drugs-in-development/releases/tag/target-hdac) | 14 | 14 | 7 |
+| [PDE4](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pde4) | 14 | 13 | 9 |
+| [ANGPTL3 and APOC3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-angptl3-apoc3) | 13 | 10 | 4 |
+| [Melanocortin receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-melanocortin) | 13 | 10 | 5 |
+| [LAG-3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-lag-3) | 13 | 9 | 3 |
+| [CD47](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd47) | 13 | 12 | 1 |
+| [CDK2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cdk2) | 13 | 13 | 1 |
+| [Somatostatin receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-somatostatin-receptor) | 13 | 12 | 8 |
+| [IL-15](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-15) | 13 | 12 | 3 |
+| [TYK2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tyk2) | 13 | 12 | 10 |
+| [EZH2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ezh2) | 12 | 11 | 6 |
+| [CD70](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd70) | 12 | 8 | 0 |
+| [CD123](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd123) | 12 | 11 | 1 |
+| [IL-23](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-23) | 12 | 9 | 9 |
+| [IL-1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-1) | 12 | 12 | 3 |
+| [NLRP3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-nlrp3) | 12 | 11 | 1 |
+| [Glucagon](https://github.com/founden-bot/drugs-in-development/releases/tag/target-glucagon) | 11 | 13 | 6 |
+| [SGLT2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-sglt2) | 11 | 7 | 5 |
+| [CD28](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd28) | 11 | 6 | 1 |
+| [IL-6](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-6) | 11 | 12 | 7 |
+| [Type I interferon](https://github.com/founden-bot/drugs-in-development/releases/tag/target-interferon) | 11 | 9 | 6 |
+| [Amyloid-beta](https://github.com/founden-bot/drugs-in-development/releases/tag/target-amyloid-beta) | 11 | 10 | 5 |
+| [Tau](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tau) | 11 | 10 | 1 |
+| [PCSK9](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pcsk9) | 10 | 10 | 8 |
+| [OX40](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ox40) | 10 | 9 | 2 |
+| [ALK](https://github.com/founden-bot/drugs-in-development/releases/tag/target-alk) | 10 | 11 | 6 |
+| [PRMT5](https://github.com/founden-bot/drugs-in-development/releases/tag/target-prmt5) | 10 | 10 | 1 |
+| [BCR-ABL](https://github.com/founden-bot/drugs-in-development/releases/tag/target-bcr-abl) | 10 | 11 | 8 |
+| [CSF1R](https://github.com/founden-bot/drugs-in-development/releases/tag/target-csf1r) | 10 | 11 | 3 |
+| [Folate receptor alpha](https://github.com/founden-bot/drugs-in-development/releases/tag/target-folate-receptor-alpha) | 10 | 11 | 4 |
+| [TL1A](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tl1a) | 10 | 10 | 3 |
+
 ## The companies with the most drugs in trials
 
 [Every company with three or more](https://newscience.ac/drugs-in-development/companies), and [what the ranking says](https://newscience.ac/blog/companies-with-most-drugs-in-trials-2026).
@@ -275,7 +369,7 @@
 | [Daewoong Pharmaceutical](https://github.com/founden-bot/drugs-in-development/releases/tag/company-daewoong-pharmaceutical) | 9 | 5 |
 | [Sumitomo Pharma](https://github.com/founden-bot/drugs-in-development/releases/tag/company-sumitomo-pharma) | 9 | 1 |
 
-A drug that is tested for two diseases stands under both. Drugs still in the laboratory, and trials that universities or hospitals run, are not on these lists.
+A drug that is tested for two diseases, or acts on two targets, stands under both. Drugs still in the laboratory, and trials that universities or hospitals run, are not on these lists.
 
 [Paste your own companies](https://newscience.ac/biotech-watchlist) to see what each has coming: talks, FDA dates, trial results. Free, no account. [Researcher Pro](https://newscience.ac/pricing) gives every list whole as a file and an email the same day an FDA or trial date moves: free for 21 days without a card, then $49 a month.
 

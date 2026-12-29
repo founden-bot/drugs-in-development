@@ -471,6 +471,13 @@
 | [Kyowa Kirin](https://github.com/founden-bot/drugs-in-development/releases/tag/company-kyowa-kirin) | 12 | 2 |
 | [Hutchmed](https://github.com/founden-bot/drugs-in-development/releases/tag/company-hutchmed) | 12 | 7 |
 | [Hangzhou Zhongmei Huadong Pharmaceutical](https://github.com/founden-bot/drugs-in-development/releases/tag/company-hangzhou-zhongmei-huadong-pharmaceutical) | 11 | 4 |
+| [Alnylam Pharmaceuticals](https://github.com/founden-bot/drugs-in-development/releases/tag/company-alnylam-pharmaceuticals) | 11 | 3 |
+| [Chiesi Farmaceutici](https://github.com/founden-bot/drugs-in-development/releases/tag/company-chiesi-farmaceutici) | 10 | 6 |
+| [Tasly Pharmaceutical Group](https://github.com/founden-bot/drugs-in-development/releases/tag/company-tasly-pharmaceutical-group) | 10 | 5 |
+| [Gan & Lee](https://github.com/founden-bot/drugs-in-development/releases/tag/company-gan-lee) | 9 | 4 |
+| [Celltrion](https://github.com/founden-bot/drugs-in-development/releases/tag/company-celltrion) | 9 | 6 |
+| [PT. Prodia Stem Cell Indonesia](https://github.com/founden-bot/drugs-in-development/releases/tag/company-pt-prodia-stem-cell-indonesia) | 9 | 1 |
+| [Sumitomo Pharma](https://github.com/founden-bot/drugs-in-development/releases/tag/company-sumitomo-pharma) | 9 | 1 |
 
 A drug that is tested for two diseases, or acts on two targets, stands under both. Drugs still in the laboratory, and trials that universities or hospitals run, are not on these lists.
 

@@ -10,7 +10,7 @@
 - [As one PowerPoint slide](https://newscience.ac/competitive-landscape-slides) for your own deck, free, for each disease and target
 - By program: `https://newscience.ac/api/v1/drugs-in-development?disease=iga-nephropathy` or `?target=glp-1` (JSON, or CSV with `&format=csv`), free, no key
 - In Claude or ChatGPT: the tool `get_drugs_in_development` at `https://newscience.ac/api/mcp/drugs-in-development`
-- As a report on one disease or target, PDF, PowerPoint and Excel, $149: [choose one, or read a whole one free](https://newscience.ac/pipeline-reports)
+- As a pipeline report on one disease, target or kind of drug, PDF, PowerPoint and Excel, $149 for your whole company: [choose one, or read a whole one free](https://newscience.ac/pipeline-reports). Each page below says what other sellers ask for the same subject, and when their report came out
 - Beside it: [what 2027 brings for each disease](https://github.com/founden-bot/new-drugs-2027), and [what a paid pipeline report costs](https://github.com/founden-bot/biotech-database-prices/releases/tag/drug-pipeline-report)
 
 | Disease | Drugs | Companies | In Phase 3 |
@@ -306,6 +306,17 @@
 | [CSF1R](https://github.com/founden-bot/drugs-in-development/releases/tag/target-csf1r) | 10 | 11 | 3 |
 | [Folate receptor alpha](https://github.com/founden-bot/drugs-in-development/releases/tag/target-folate-receptor-alpha) | 10 | 11 | 4 |
 | [TL1A](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tl1a) | 10 | 10 | 3 |
+
+## By kind of drug
+
+| Kind | Drugs | Companies | In Phase 3 |
+|---|---|---|---|
+| [Antibody-drug conjugates](https://github.com/founden-bot/drugs-in-development/releases/tag/kind-conjugates) | 216 | 111 | 71 |
+| [Bispecific antibodies](https://github.com/founden-bot/drugs-in-development/releases/tag/kind-bispecifics) | 226 | 120 | 69 |
+| [RNA drugs](https://github.com/founden-bot/drugs-in-development/releases/tag/kind-rna) | 168 | 99 | 43 |
+| [Radiopharmaceuticals](https://github.com/founden-bot/drugs-in-development/releases/tag/kind-radiopharmaceuticals) | 82 | 52 | 14 |
+| [Gene therapies](https://github.com/founden-bot/drugs-in-development/releases/tag/kind-gene-therapies) | 195 | 134 | 41 |
+| [Cell therapies](https://github.com/founden-bot/drugs-in-development/releases/tag/kind-cell-therapies) | 448 | 288 | 57 |
 
 ## The companies with the most drugs in trials
 

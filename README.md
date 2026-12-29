@@ -2,6 +2,8 @@
 
 **For 198 diseases: every drug that companies test in people, with the company, the phase, the trials and the day the next one ends.** ClinicalTrials.gov holds the trials but not this list: one drug can stand there under its code, its name and its dose. We read each trial and put them together. Last read on December 28, 2026.
 
+- [Search all of them at once](https://newscience.ac/drug-pipeline-database): any mix of disease, target, kind of drug, phase and company, free and without an account ([what is in it](https://github.com/founden-bot/drugs-in-development/releases/tag/drug-pipeline-database))
+- [New in trials in 2026](https://github.com/founden-bot/drugs-in-development/releases/tag/new-drugs-in-clinical-trials-2026): 773 drugs that companies tested in people for the first time, by disease and company
 - [Choose a disease on the site](https://newscience.ac/drugs-in-development), with a free file for each
 - [Choose a target](https://newscience.ac/drugs-in-development/targets), such as GLP-1 or KRAS, with a free file for each
 - [Look up one drug by its name or code](https://newscience.ac/drugs): who tests it, its trials, and what it competes with
@@ -342,7 +344,6 @@
 | [Shanghai Henlius Biotech](https://github.com/founden-bot/drugs-in-development/releases/tag/company-shanghai-henlius-biotech) | 19 | 10 |
 | [BioNTech](https://github.com/founden-bot/drugs-in-development/releases/tag/company-biontech) | 18 | 5 |
 | [Vertex](https://github.com/founden-bot/drugs-in-development/releases/tag/company-vertex) | 17 | 7 |
-| [Biogen](https://github.com/founden-bot/drugs-in-development/releases/tag/company-biogen) | 17 | 9 |
 | [Merck KGaA](https://github.com/founden-bot/drugs-in-development/releases/tag/company-merck-kgaa) | 17 | 5 |
 | [BeOne Medicines (BeiGene)](https://github.com/founden-bot/drugs-in-development/releases/tag/company-beone-medicines-beigene) | 16 | 8 |
 | [Chongqing Precision Biotech](https://github.com/founden-bot/drugs-in-development/releases/tag/company-chongqing-precision-biotech) | 16 | 0 |
@@ -352,6 +353,7 @@
 | [Sinocelltech](https://github.com/founden-bot/drugs-in-development/releases/tag/company-sinocelltech) | 14 | 9 |
 | [Ono Pharmaceutical](https://github.com/founden-bot/drugs-in-development/releases/tag/company-ono-pharmaceutical) | 14 | 4 |
 | [Otsuka](https://github.com/founden-bot/drugs-in-development/releases/tag/company-otsuka) | 13 | 10 |
+| [Biogen](https://github.com/founden-bot/drugs-in-development/releases/tag/company-biogen) | 13 | 9 |
 | [Chong Kun Dang Pharmaceutical](https://github.com/founden-bot/drugs-in-development/releases/tag/company-chong-kun-dang-pharmaceutical) | 13 | 7 |
 | [Taiho](https://github.com/founden-bot/drugs-in-development/releases/tag/company-taiho) | 13 | 5 |
 | [Haisco Pharmaceutical Group](https://github.com/founden-bot/drugs-in-development/releases/tag/company-haisco-pharmaceutical-group) | 12 | 6 |

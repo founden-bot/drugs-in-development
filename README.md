@@ -211,9 +211,9 @@
 | [Non-Hodgkin lymphoma](https://github.com/founden-bot/drugs-in-development/releases/tag/non-hodgkin-lymphoma) | 248 | 167 | 34 |
 | [Non-muscle-invasive bladder cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/non-muscle-invasive-bladder-cancer) | 42 | 31 | 15 |
 | [Non-small cell lung cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/non-small-cell-lung-cancer) | 649 | 326 | 145 |
-| [Obesity](https://github.com/founden-bot/drugs-in-development/releases/tag/obesity) | 207 | 109 | 46 |
+| [Obesity](https://github.com/founden-bot/drugs-in-development/releases/tag/obesity) | 207 | 108 | 46 |
 | [Opioid use disorder](https://github.com/founden-bot/drugs-in-development/releases/tag/opioid-use-disorder) | 9 | 9 | 0 |
-| [Osteoarthritis](https://github.com/founden-bot/drugs-in-development/releases/tag/osteoarthritis) | 65 | 58 | 28 |
+| [Osteoarthritis](https://github.com/founden-bot/drugs-in-development/releases/tag/osteoarthritis) | 65 | 57 | 28 |
 | [Osteoporosis](https://github.com/founden-bot/drugs-in-development/releases/tag/osteoporosis) | 9 | 7 | 3 |
 | [Osteosarcoma](https://github.com/founden-bot/drugs-in-development/releases/tag/osteosarcoma) | 14 | 13 | 1 |
 | [Ovarian cancer](https://github.com/founden-bot/drugs-in-development/releases/tag/ovarian-cancer) | 310 | 199 | 36 |
@@ -303,7 +303,7 @@
 | [PD-1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pd-1) | 100 | 76 | 52 |
 | [EGFR](https://github.com/founden-bot/drugs-in-development/releases/tag/target-egfr) | 93 | 78 | 33 |
 | [VEGF](https://github.com/founden-bot/drugs-in-development/releases/tag/target-vegf) | 72 | 70 | 40 |
-| [GLP-1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-glp-1) | 70 | 55 | 37 |
+| [GLP-1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-glp-1) | 70 | 54 | 37 |
 | [BCMA](https://github.com/founden-bot/drugs-in-development/releases/tag/target-bcma) | 64 | 46 | 19 |
 | [HER2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-her2) | 62 | 53 | 30 |
 | [KRAS](https://github.com/founden-bot/drugs-in-development/releases/tag/target-kras) | 54 | 45 | 17 |
@@ -330,7 +330,7 @@
 | [B7-H3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-b7-h3) | 23 | 30 | 6 |
 | [Muscarinic receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-muscarinic) | 23 | 20 | 9 |
 | [Toll-like receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-toll-like-receptors) | 22 | 21 | 4 |
-| [GIP](https://github.com/founden-bot/drugs-in-development/releases/tag/target-gip) | 21 | 18 | 11 |
+| [GIP](https://github.com/founden-bot/drugs-in-development/releases/tag/target-gip) | 21 | 17 | 11 |
 | [AKT and mTOR](https://github.com/founden-bot/drugs-in-development/releases/tag/target-akt-mtor) | 21 | 19 | 8 |
 | [TGF-beta](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tgf-beta) | 21 | 21 | 8 |
 | [5-HT2A](https://github.com/founden-bot/drugs-in-development/releases/tag/target-5-ht2a) | 21 | 18 | 13 |
@@ -367,6 +367,7 @@
 | [PRMT5](https://github.com/founden-bot/drugs-in-development/releases/tag/target-prmt5) | 13 | 14 | 1 |
 | [EZH2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ezh2) | 13 | 12 | 6 |
 | [IL-15](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-15) | 13 | 12 | 3 |
+| [HIV integrase](https://github.com/founden-bot/drugs-in-development/releases/tag/target-hiv-integrase) | 13 | 3 | 5 |
 | [Glucagon](https://github.com/founden-bot/drugs-in-development/releases/tag/target-glucagon) | 12 | 14 | 6 |
 | [CD28](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd28) | 12 | 7 | 1 |
 | [CSF1R](https://github.com/founden-bot/drugs-in-development/releases/tag/target-csf1r) | 12 | 14 | 6 |
@@ -377,6 +378,8 @@
 | [IL-6](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-6) | 12 | 13 | 8 |
 | [IL-1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-1) | 12 | 12 | 3 |
 | [NLRP3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-nlrp3) | 12 | 11 | 1 |
+| [Insulin](https://github.com/founden-bot/drugs-in-development/releases/tag/target-insulin) | 12 | 6 | 5 |
+| [Dopamine D2 and D3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-dopamine-d2-d3) | 12 | 15 | 8 |
 | [SGLT2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-sglt2) | 11 | 7 | 5 |
 | [CEACAM5](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ceacam5) | 11 | 10 | 1 |
 | [Type I interferon](https://github.com/founden-bot/drugs-in-development/releases/tag/target-interferon) | 11 | 10 | 6 |
@@ -389,6 +392,123 @@
 | [CDH17](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cdh17) | 10 | 10 | 2 |
 | [ROS1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ros1) | 10 | 11 | 6 |
 | [TL1A](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tl1a) | 10 | 10 | 3 |
+| [CCR8](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ccr8) | 10 | 9 | 0 |
+| [IDH1 and IDH2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-idh) | 10 | 10 | 5 |
+| [Factor XI](https://github.com/founden-bot/drugs-in-development/releases/tag/target-factor-xi) | 10 | 7 | 4 |
+| [HIV reverse transcriptase](https://github.com/founden-bot/drugs-in-development/releases/tag/target-hiv-reverse-transcriptase) | 10 | 4 | 6 |
+| [PDGFR](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pdgfr) | 10 | 10 | 6 |
+| [GnRH receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-gnrh) | 10 | 9 | 6 |
+| [TIM-3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tim-3) | 9 | 10 | 3 |
+| [AXL](https://github.com/founden-bot/drugs-in-development/releases/tag/target-axl) | 9 | 9 | 3 |
+| [Topoisomerase I](https://github.com/founden-bot/drugs-in-development/releases/tag/target-topoisomerase-1) | 9 | 9 | 3 |
+| [Lipoprotein(a)](https://github.com/founden-bot/drugs-in-development/releases/tag/target-lpa) | 9 | 8 | 4 |
+| [Cardiac myosin](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cardiac-myosin) | 9 | 6 | 6 |
+| [Orexin](https://github.com/founden-bot/drugs-in-development/releases/tag/target-orexin) | 9 | 9 | 7 |
+| [NMDA receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-nmda) | 9 | 9 | 3 |
+| [Hepatitis B virus RNA](https://github.com/founden-bot/drugs-in-development/releases/tag/target-hepatitis-b-rna) | 9 | 9 | 3 |
+| [ROCK](https://github.com/founden-bot/drugs-in-development/releases/tag/target-rock) | 9 | 8 | 4 |
+| [CD22](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd22) | 8 | 8 | 0 |
+| [BET](https://github.com/founden-bot/drugs-in-development/releases/tag/target-bet) | 8 | 8 | 2 |
+| [FcRn](https://github.com/founden-bot/drugs-in-development/releases/tag/target-fcrn) | 8 | 4 | 7 |
+| [IL-33 and ST2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-33) | 8 | 8 | 3 |
+| [GDF-15](https://github.com/founden-bot/drugs-in-development/releases/tag/target-gdf-15) | 8 | 7 | 3 |
+| [Endothelin receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-endothelin) | 8 | 7 | 7 |
+| [Prostacyclin receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-prostacyclin) | 8 | 6 | 7 |
+| [Prostaglandin FP receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-fp-receptor) | 8 | 7 | 6 |
+| [Gastric proton pump](https://github.com/founden-bot/drugs-in-development/releases/tag/target-proton-pump) | 8 | 9 | 7 |
+| [TEAD](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tead) | 7 | 7 | 1 |
+| [Menin](https://github.com/founden-bot/drugs-in-development/releases/tag/target-menin) | 7 | 8 | 3 |
+| [FAP](https://github.com/founden-bot/drugs-in-development/releases/tag/target-fap) | 7 | 7 | 0 |
+| [KAT6](https://github.com/founden-bot/drugs-in-development/releases/tag/target-kat6) | 7 | 7 | 2 |
+| [MUC1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-muc1) | 7 | 6 | 0 |
+| [S1P receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-s1p) | 7 | 6 | 7 |
+| [CGRP](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cgrp) | 7 | 5 | 5 |
+| [GABA-A receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-gaba-a) | 7 | 8 | 4 |
+| [Influenza PA endonuclease](https://github.com/founden-bot/drugs-in-development/releases/tag/target-influenza-pa) | 7 | 6 | 6 |
+| [Soluble guanylate cyclase](https://github.com/founden-bot/drugs-in-development/releases/tag/target-sgc) | 7 | 4 | 3 |
+| [Parathyroid hormone receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-parathyroid-hormone) | 7 | 7 | 4 |
+| [ROR1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ror1) | 6 | 6 | 1 |
+| [CD7](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd7) | 6 | 5 | 0 |
+| [B7-H4](https://github.com/founden-bot/drugs-in-development/releases/tag/target-b7-h4) | 6 | 7 | 3 |
+| [Tissue factor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tissue-factor) | 6 | 6 | 2 |
+| [EpCAM](https://github.com/founden-bot/drugs-in-development/releases/tag/target-epcam) | 6 | 6 | 0 |
+| [Claudin 6](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cldn6) | 6 | 6 | 1 |
+| [DNMT](https://github.com/founden-bot/drugs-in-development/releases/tag/target-dnmt) | 6 | 6 | 3 |
+| [NKG2D ligand](https://github.com/founden-bot/drugs-in-development/releases/tag/target-nkg2d-ligands) | 6 | 5 | 0 |
+| [TNF](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tnf) | 6 | 6 | 3 |
+| [Alpha4beta7 integrin](https://github.com/founden-bot/drugs-in-development/releases/tag/target-alpha4beta7) | 6 | 5 | 1 |
+| [Plasma kallikrein](https://github.com/founden-bot/drugs-in-development/releases/tag/target-plasma-kallikrein) | 6 | 5 | 5 |
+| [SYK](https://github.com/founden-bot/drugs-in-development/releases/tag/target-syk) | 6 | 6 | 4 |
+| [FGF21](https://github.com/founden-bot/drugs-in-development/releases/tag/target-fgf21) | 6 | 5 | 4 |
+| [Thyroid hormone receptor beta](https://github.com/founden-bot/drugs-in-development/releases/tag/target-thr-beta) | 6 | 6 | 2 |
+| [Transthyretin (TTR)](https://github.com/founden-bot/drugs-in-development/releases/tag/target-transthyretin) | 6 | 6 | 6 |
+| [Alpha-synuclein](https://github.com/founden-bot/drugs-in-development/releases/tag/target-alpha-synuclein) | 6 | 6 | 3 |
+| [Huntingtin](https://github.com/founden-bot/drugs-in-development/releases/tag/target-huntingtin) | 6 | 5 | 1 |
+| [Factor VIII](https://github.com/founden-bot/drugs-in-development/releases/tag/target-factor-viii) | 6 | 7 | 6 |
+| [Plasminogen](https://github.com/founden-bot/drugs-in-development/releases/tag/target-plasminogen) | 6 | 6 | 4 |
+| [HIF prolyl hydroxylase](https://github.com/founden-bot/drugs-in-development/releases/tag/target-hif-ph) | 6 | 6 | 5 |
+| [Growth hormone receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-growth-hormone) | 6 | 6 | 5 |
+| [KIF18A](https://github.com/founden-bot/drugs-in-development/releases/tag/target-kif18a) | 5 | 4 | 0 |
+| [SHP2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-shp2) | 5 | 5 | 1 |
+| [CDH6](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cdh6) | 5 | 6 | 1 |
+| [STEAP1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-steap1) | 5 | 5 | 1 |
+| [TNFR2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tnfr2) | 5 | 4 | 0 |
+| [TRK](https://github.com/founden-bot/drugs-in-development/releases/tag/target-trk) | 5 | 5 | 2 |
+| [5T4](https://github.com/founden-bot/drugs-in-development/releases/tag/target-5t4) | 5 | 5 | 0 |
+| [Mesothelin](https://github.com/founden-bot/drugs-in-development/releases/tag/target-mesothelin) | 5 | 4 | 0 |
+| [MUC16 (CA-125)](https://github.com/founden-bot/drugs-in-development/releases/tag/target-muc16) | 5 | 3 | 0 |
+| [CA9 (CAIX)](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ca9) | 5 | 5 | 1 |
+| [GRPR](https://github.com/founden-bot/drugs-in-development/releases/tag/target-grpr) | 5 | 4 | 0 |
+| [FAK](https://github.com/founden-bot/drugs-in-development/releases/tag/target-fak) | 5 | 7 | 2 |
+| [IRAK4](https://github.com/founden-bot/drugs-in-development/releases/tag/target-irak4) | 5 | 5 | 0 |
+| [TSH receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tsh-receptor) | 5 | 5 | 1 |
+| [Aldosterone synthase](https://github.com/founden-bot/drugs-in-development/releases/tag/target-aldosterone-synthase) | 5 | 4 | 4 |
+| [Angiotensinogen](https://github.com/founden-bot/drugs-in-development/releases/tag/target-angiotensinogen) | 5 | 5 | 1 |
+| [CB1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cb1) | 5 | 5 | 1 |
+| [TMPRSS6](https://github.com/founden-bot/drugs-in-development/releases/tag/target-tmprss6) | 5 | 5 | 2 |
+| [Thrombopoietin receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-thrombopoietin) | 5 | 4 | 4 |
+| [SARS-CoV-2 main protease](https://github.com/founden-bot/drugs-in-development/releases/tag/target-sars-cov-2-protease) | 5 | 3 | 3 |
+| [PDE3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pde3) | 5 | 4 | 3 |
+| [PDE5](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pde5) | 5 | 5 | 3 |
+| [GLP-2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-glp-2) | 5 | 5 | 3 |
+| [Glucosylceramide synthase](https://github.com/founden-bot/drugs-in-development/releases/tag/target-glucosylceramide-synthase) | 5 | 5 | 4 |
+| [CD5](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd5) | 4 | 4 | 0 |
+| [LSD1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-lsd1) | 4 | 4 | 1 |
+| [MALT1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-malt1) | 4 | 4 | 0 |
+| [CD79b](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd79b) | 4 | 4 | 2 |
+| [RET](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ret) | 4 | 4 | 1 |
+| [EP4](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ep4) | 4 | 4 | 1 |
+| [PTK7](https://github.com/founden-bot/drugs-in-development/releases/tag/target-ptk7) | 4 | 4 | 0 |
+| [MDM2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-mdm2) | 4 | 4 | 1 |
+| [CBP and p300](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cbp-p300) | 4 | 4 | 1 |
+| [Beta-catenin](https://github.com/founden-bot/drugs-in-development/releases/tag/target-beta-catenin) | 4 | 4 | 0 |
+| [Aurora kinase](https://github.com/founden-bot/drugs-in-development/releases/tag/target-aurora-kinase) | 4 | 5 | 0 |
+| [Gamma-secretase](https://github.com/founden-bot/drugs-in-development/releases/tag/target-gamma-secretase) | 4 | 4 | 1 |
+| [IL-31](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-31) | 4 | 4 | 1 |
+| [IL-5](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-5) | 4 | 4 | 4 |
+| [LFA-1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-lfa-1) | 4 | 4 | 2 |
+| [Calcineurin](https://github.com/founden-bot/drugs-in-development/releases/tag/target-calcineurin) | 4 | 5 | 3 |
+| [IGF-1R](https://github.com/founden-bot/drugs-in-development/releases/tag/target-igf-1r) | 4 | 3 | 2 |
+| [Mineralocorticoid receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-mineralocorticoid-receptor) | 4 | 4 | 3 |
+| [URAT1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-urat1) | 4 | 4 | 2 |
+| [SOD1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-sod1) | 4 | 4 | 1 |
+| [Alpha-2-delta](https://github.com/founden-bot/drugs-in-development/releases/tag/target-alpha-2-delta) | 4 | 4 | 3 |
+| [DPP1 (cathepsin C)](https://github.com/founden-bot/drugs-in-development/releases/tag/target-dpp1) | 4 | 4 | 3 |
+| [Calcium-sensing receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-calcium-sensing-receptor) | 4 | 4 | 4 |
+| [RANKL](https://github.com/founden-bot/drugs-in-development/releases/tag/target-rankl) | 4 | 4 | 3 |
+| [HIF-2 alpha](https://github.com/founden-bot/drugs-in-development/releases/tag/target-hif-2) | 3 | 3 | 2 |
+| [NKG2A](https://github.com/founden-bot/drugs-in-development/releases/tag/target-nkg2a) | 3 | 3 | 1 |
+| [PVRIG](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pvrig) | 3 | 3 | 0 |
+| [CD33](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd33) | 3 | 3 | 1 |
+| [PLK1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-plk1) | 3 | 3 | 0 |
+| [CDK7](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cdk7) | 3 | 3 | 0 |
+| [STAT3](https://github.com/founden-bot/drugs-in-development/releases/tag/target-stat3) | 3 | 3 | 0 |
+| [GD2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-gd2) | 3 | 3 | 1 |
+| [IL-25](https://github.com/founden-bot/drugs-in-development/releases/tag/target-il-25) | 3 | 3 | 0 |
+| [Relaxin receptor](https://github.com/founden-bot/drugs-in-development/releases/tag/target-relaxin) | 3 | 4 | 0 |
+| [CETP](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cetp) | 3 | 3 | 3 |
+| [LRRK2](https://github.com/founden-bot/drugs-in-development/releases/tag/target-lrrk2) | 3 | 4 | 0 |
+| [Nav1.8](https://github.com/founden-bot/drugs-in-development/releases/tag/target-nav1-8) | 3 | 2 | 2 |
 
 ## By kind of drug
 
@@ -403,7 +523,7 @@
 | [Protein degraders](https://github.com/founden-bot/drugs-in-development/releases/tag/kind-protein-degraders) | 79 | 54 | 20 |
 | [Cancer vaccines](https://github.com/founden-bot/drugs-in-development/releases/tag/kind-cancer-vaccines) | 55 | 44 | 8 |
 | [Vaccines](https://github.com/founden-bot/drugs-in-development/releases/tag/kind-vaccines) | 238 | 122 | 60 |
-| [Peptide drugs](https://github.com/founden-bot/drugs-in-development/releases/tag/kind-peptides) | 147 | 116 | 70 |
+| [Peptide drugs](https://github.com/founden-bot/drugs-in-development/releases/tag/kind-peptides) | 147 | 115 | 70 |
 
 ## The companies with the most drugs in trials
 

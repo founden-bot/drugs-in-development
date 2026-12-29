@@ -6,6 +6,7 @@
 - [New in trials in 2026](https://github.com/founden-bot/drugs-in-development/releases/tag/new-drugs-in-clinical-trials-2026): 969 drugs that companies tested in people for the first time, by disease and company
 - [Choose a disease on the site](https://newscience.ac/drugs-in-development), with a free file for each
 - [Choose a target](https://newscience.ac/drugs-in-development/targets), such as GLP-1 or KRAS, with a free file for each
+- What the FDA has approved already, since 1985: [by disease](https://newscience.ac/fda-drug-approvals-by-disease) and [by target](https://newscience.ac/fda-drug-approvals-by-target)
 - [Look up one drug by its name or code](https://newscience.ac/drugs): who tests it, its trials, and what it competes with
 - [As one PowerPoint slide](https://newscience.ac/competitive-landscape-slides) for your own deck, free, for each disease and target
 - By program: `https://newscience.ac/api/v1/drugs-in-development?disease=iga-nephropathy` or `?target=glp-1` (JSON, or CSV with `&format=csv`), free, no key
@@ -311,7 +312,7 @@
 | [CD20](https://github.com/founden-bot/drugs-in-development/releases/tag/target-cd20) | 47 | 36 | 21 |
 | [JAK](https://github.com/founden-bot/drugs-in-development/releases/tag/target-jak) | 43 | 34 | 26 |
 | [Complement](https://github.com/founden-bot/drugs-in-development/releases/tag/target-complement) | 43 | 35 | 24 |
-| [PD-L1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pd-l1) | 41 | 38 | 19 |
+| [PD-L1](https://github.com/founden-bot/drugs-in-development/releases/tag/target-pd-l1) | 40 | 38 | 18 |
 | [MET](https://github.com/founden-bot/drugs-in-development/releases/tag/target-met) | 40 | 37 | 11 |
 | [PSMA](https://github.com/founden-bot/drugs-in-development/releases/tag/target-psma) | 36 | 29 | 9 |
 | [DNA repair](https://github.com/founden-bot/drugs-in-development/releases/tag/target-dna-repair) | 32 | 24 | 2 |
